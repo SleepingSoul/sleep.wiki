@@ -31,4 +31,9 @@ To create your own, you need to:
 
 1. **Add the packages that engine depends on to the game project**
 
-    To do this, add the same nuget package that you used for setuping Engine Project, to the game project.
+    To do this, add the same nuget package that you used for setuping Engine Project, to the game project. Open the nuget console and run:
+
+    Install-Package sleep_dependencies -Source "{path to repository root}\packages\sleep_dependencies.1.0.0"\
+    Be sure to select your project under the _Default Project_ dropdown
+
+
