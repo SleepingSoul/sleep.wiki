@@ -1,7 +1,7 @@
-This tutorial describes how to setup a blank gameplay project that uses Sleep Engine. 
+This tutorial describes how to setup a blank gameplay project that uses Sleep Engine. For this, you need to build the engine first.
 
 After performing all the steps, we will have a solution with 2 projects - one for engine and one for your game.
-The repository is a solution containing that already contains a project for engine, and projects for each demo game, that were setupped using this process.
+The repository is a solution that already contains a project for engine, and projects for each demo game, that were setupped using this process.
 
 To create your own, you need to:
 
@@ -29,4 +29,6 @@ To create your own, you need to:
 
     (from top to bottom) _SleepPropsDebug -> SleepProps -> SleepSharedPch_
 
+1. **Add the packages that engine depends on to the game project**
 
+    To do this, add the same nuget package that you used for setuping Engine Project, to the game project.
